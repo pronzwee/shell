@@ -42,7 +42,8 @@ Item {
             margins: 12
          }
          placeholderText: "search apps..."
-         background: Rectangle { radius: 9; color: "#2e2e2e" }
+         placeholderTextColor: Theme.fg
+         background: Rectangle { radius: 9; color: '#161515' }
          color: Theme.fg
          focus: true
          onTextChanged: applist.currentIndex = 0
@@ -72,7 +73,7 @@ Item {
             width: ListView.view.width
             height: 50
             radius: 10
-            color: ListView.isCurrentItem ? "blue" : Theme.bg
+            color: ListView.isCurrentItem ? '#161515' : Theme.bg
 
             Row {
                anchors.left: parent.left

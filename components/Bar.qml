@@ -7,6 +7,7 @@ import QtQuick.Controls
 
 import qs.theme
 import qs.config
+import qs.services
 
 PanelWindow {
    id: root
@@ -33,6 +34,13 @@ PanelWindow {
       height: app.visible ? 350 : 40
       color: Theme.bg
       radius:  25
+
+      Text {
+         anchors.centerIn: parent
+         text: Time.hours + ":" + Time.minutes
+         color: Theme.fg
+         visible: !app.visible
+      }
       Behavior on width { NumberAnimation { duration: 200; easing.type: Easing.OutCubic }}
       Behavior on height { NumberAnimation { duration: 200; easing.type: Easing.OutCubic }}
 
